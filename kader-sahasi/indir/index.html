@@ -1,0 +1,26 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kader Sahası'nı indir</title>
+<meta name="description" content="Kader Sahası: Futbol Kariyeri. Ücretsiz, internetsiz futbolcu kariyer oyunu. App Store ve Google Play.">
+<meta property="og:title" content="Kader Sahası'nı indir"><meta property="og:description" content="Futbolcu ol, her kararın iz bıraksın. Ücretsiz."><meta property="og:image" content="https://ozgurertop1.github.io/kader-sahasi/icon.png">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function () {
+  var IOS = 'https://apps.apple.com/app/id6838108369';
+  var src = (new URLSearchParams(location.search).get('k') || 'site').replace(/[^a-z0-9_-]/gi, '');
+  var ANDROID = 'https://play.google.com/store/apps/details?id=com.destinyfield.game&referrer=utm_source%3D' + src;
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  window.__links = { ios: IOS, android: ANDROID };
+  if (isIOS) location.replace(IOS);
+  else if (isAndroid) location.replace(ANDROID);
+})();
+</script></head><body><main>
+<header><a href="../index.html" aria-label="Kader Sahası ana sayfa"><img src="../icon.png" alt="">Kader Sahası</a></header>
+<h1>Kader Sahası'nı indir</h1>
+<p>Futbolcu ol, her kararın iz bıraksın. Ücretsiz.</p>
+<a class="store" id="ios" href="https://apps.apple.com/app/id6838108369"><small>iPhone ve iPad için</small>App Store'dan indir</a>
+<a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.destinyfield.game"><small>Android için</small>Google Play'den indir</a>
+<script>if (window.__links) document.getElementById('android').href = window.__links.android;</script>
+<footer><a href="../index.html">Kader Sahası</a> · <a href="../gizlilik.html">Gizlilik</a></footer>
+</main></body></html>
