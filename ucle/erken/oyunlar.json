@@ -1,0 +1,14 @@
+{
+ "surum": 1,
+ "oyunlar": [
+  {"id": "kader-sahasi", "ad": {"tr": "Kader Sahası", "en": "Destiny Field"}, "alt": {"tr": "Seçimlerinle ilerleyen futbol kariyeri", "en": "A football career shaped by your choices"}, "ios": "6838108369", "paket": "com.destinyfield.game", "android": "test"},
+  {"id": "ucle", "ad": {"tr": "Üçle!", "en": "Üçle!"}, "alt": {"tr": "Türkiye'den simgelerle taş eşleştirme", "en": "Tile matching with icons from Türkiye"}, "ios": "6830563471", "paket": "com.ucle.app", "android": "test"},
+  {"id": "fisilti", "ad": {"tr": "Fısıltıköy", "en": "Fısıltıköy"}, "alt": {"tr": "Söylentiyi köyde kulaktan kulağa taşı", "en": "Pass a rumor around a small village"}, "ios": "6852140644", "paket": "com.ozgurertop.fisilti", "android": "test"},
+  {"id": "emanet", "ad": {"tr": "Kırık Hatıralar", "en": "Mending Memories"}, "alt": {"tr": "Kırık eşyaları onar, sahibine geri ver", "en": "Repair broken keepsakes and return them"}, "ios": "6852140135", "paket": "com.ozgurertop.emanet", "android": "test"},
+  {"id": "kadraj", "ad": {"tr": "Kadrajda Kal", "en": "Keep It in Frame"}, "alt": {"tr": "Kamerayı yönettiğin sakin bulmaca", "en": "A calm puzzle where you move the camera"}, "ios": "6852140365", "paket": "com.ozgurertop.kadraj", "android": "test"},
+  {"id": "ninegate", "ad": {"tr": "Ninegate", "en": "Ninegate"}, "alt": {"tr": "Kulelerin çift çift savaştığı savunma", "en": "Tower defense where towers fight in pairs"}, "ios": "6852149294", "paket": "com.ozgurertop.ninegate", "android": "test"},
+  {"id": "kayip-muhur", "ad": {"tr": "Kayıp Mühür", "en": "The Lost Seal"}, "alt": {"tr": "İstanbul'da geçen gizem ve bulmaca", "en": "A mystery puzzle set in Istanbul"}, "ios": "6852139956", "paket": "com.kayipmuhur.app", "android": "test"},
+  {"id": "miras", "ad": {"tr": "Yirmi Saniye", "en": "Twenty Seconds"}, "alt": {"tr": "20 saniyelik bayrak koşusu", "en": "A 20-second relay run"}, "ios": "6852303234", "paket": "com.ozgurertop.miras", "android": "test"},
+  {"id": "mossivelle", "ad": {"tr": "Mossivelle", "en": "Mossivelle"}, "alt": {"tr": "Birleştir, adanı yeniden canlandır", "en": "Merge items and bring islands back to life"}, "ios": "6850232455", "paket": "com.ozgurertop.littleworlds", "android": "yok"}
+ ]
+}
