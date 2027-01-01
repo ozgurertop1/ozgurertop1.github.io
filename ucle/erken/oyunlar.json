@@ -9,6 +9,6 @@
   {"id": "ninegate", "ad": {"tr": "Ninegate", "en": "Ninegate"}, "alt": {"tr": "Kulelerin çift çift savaştığı savunma", "en": "Tower defense where towers fight in pairs"}, "ios": "6852149294", "paket": "com.ozgurertop.ninegate", "android": "test"},
   {"id": "kayip-muhur", "ad": {"tr": "Kayıp Mühür", "en": "The Lost Seal"}, "alt": {"tr": "İstanbul'da geçen gizem ve bulmaca", "en": "A mystery puzzle set in Istanbul"}, "ios": "6852139956", "paket": "com.kayipmuhur.app", "android": "test"},
   {"id": "miras", "ad": {"tr": "Yirmi Saniye", "en": "Twenty Seconds"}, "alt": {"tr": "20 saniyelik bayrak koşusu", "en": "A 20-second relay run"}, "ios": "6852303234", "paket": "com.ozgurertop.miras", "android": "test"},
-  {"id": "mossivelle", "ad": {"tr": "Mossivelle", "en": "Mossivelle"}, "alt": {"tr": "Birleştir, adanı yeniden canlandır", "en": "Merge items and bring islands back to life"}, "ios": "6850232455", "paket": "com.ozgurertop.littleworlds", "android": "yok"}
+  {"id": "mossivelle", "ad": {"tr": "Mossivelle", "en": "Mossivelle"}, "alt": {"tr": "Birleştir, adanı yeniden canlandır", "en": "Merge items and bring islands back to life"}, "ios": "6850232455", "paket": "com.ozgurertop.mossivelle", "android": "test"}
  ]
 }
